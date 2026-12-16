@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026/12/15 18:30:37",
+  "updateTime": "2026/12/16 12:55:29",
   "stockList": [
     {
       "category": "核1",
@@ -12,13 +12,13 @@
       "dividendPayoutRatio": 70,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位20%，3只合计60%-70%",
-      "price": 30.62,
-      "yesterdayClose": 30.6,
-      "pe": 22.94,
+      "price": 30.64,
+      "yesterdayClose": 30.62,
+      "pe": 22.96,
       "pb": 3.28,
       "marketCap": "0.00",
-      "ma120": 28.846,
-      "updateTime": "2026/12/15 18:30:21"
+      "ma120": 28.884,
+      "updateTime": "2026/12/16 12:55:12"
     },
     {
       "category": "核1",
@@ -31,13 +31,13 @@
       "dividendPayoutRatio": 60,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位20%，3只合计60%-70%",
-      "price": 49.91,
-      "yesterdayClose": 49.62,
-      "pe": 20.04,
-      "pb": 2.45,
+      "price": 50.49,
+      "yesterdayClose": 49.91,
+      "pe": 20.27,
+      "pb": 2.48,
       "marketCap": "0.00",
-      "ma120": 46.284,
-      "updateTime": "2026/12/15 18:30:22"
+      "ma120": 46.383,
+      "updateTime": "2026/12/16 12:55:13"
     },
     {
       "category": "核1",
@@ -50,13 +50,13 @@
       "dividendPayoutRatio": 65,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位15%，3只合计60%-70%",
-      "price": 4.77,
-      "yesterdayClose": 4.78,
-      "pe": 17.14,
+      "price": 4.73,
+      "yesterdayClose": 4.77,
+      "pe": 16.99,
       "pb": 0.57,
       "marketCap": "0.00",
-      "ma120": 4.742,
-      "updateTime": "2026/12/15 18:30:24"
+      "ma120": 4.743,
+      "updateTime": "2026/12/16 12:55:15"
     },
     {
       "category": "备1",
@@ -69,17 +69,17 @@
       "dividendPayoutRatio": 55,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 57.33,
-      "yesterdayClose": 57.08,
-      "pe": 18.12,
-      "pb": 3.99,
+      "price": 56.72,
+      "yesterdayClose": 57.33,
+      "pe": 17.93,
+      "pb": 3.95,
       "marketCap": "0.00",
-      "ma120": 54.196,
-      "updateTime": "2026/12/15 18:30:25"
+      "ma120": 54.267,
+      "updateTime": "2026/12/16 12:55:17"
     },
     {
       "category": "备1",
-      "name": "�����ɷ�",
+      "name": "XD������",
       "code": "600887",
       "lastYearDividend": 0.96,
       "ttmDividend": 0.96,
@@ -88,13 +88,13 @@
       "dividendPayoutRatio": 52,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 34.86,
-      "yesterdayClose": 34.72,
-      "pe": 22.18,
-      "pb": 3.88,
+      "price": 33.75,
+      "yesterdayClose": 34.44,
+      "pe": 21.47,
+      "pb": 3.94,
       "marketCap": "0.00",
-      "ma120": 28.148,
-      "updateTime": "2026/12/15 18:30:27"
+      "ma120": 27.808,
+      "updateTime": "2026/12/16 12:55:18"
     },
     {
       "category": "备1",
@@ -107,13 +107,13 @@
       "dividendPayoutRatio": 60,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 40.1,
-      "yesterdayClose": 39.7,
-      "pe": 9.05,
-      "pb": 1.49,
+      "price": 39.68,
+      "yesterdayClose": 40.1,
+      "pe": 8.96,
+      "pb": 1.48,
       "marketCap": "0.00",
-      "ma120": 38.589,
-      "updateTime": "2026/12/15 18:30:29"
+      "ma120": 38.626,
+      "updateTime": "2026/12/16 12:55:21"
     },
     {
       "category": "备1",
@@ -126,13 +126,13 @@
       "dividendPayoutRatio": 30,
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
-      "price": 7.32,
-      "yesterdayClose": 7.39,
-      "pe": 8.35,
-      "pb": 0.88,
+      "price": 7.33,
+      "yesterdayClose": 7.32,
+      "pe": 8.36,
+      "pb": 0.89,
       "marketCap": "0.00",
-      "ma120": 6.882,
-      "updateTime": "2026/12/15 18:30:30"
+      "ma120": 6.889,
+      "updateTime": "2026/12/16 12:55:22"
     },
     {
       "category": "备1",
@@ -145,13 +145,13 @@
       "dividendPayoutRatio": 20,
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
-      "price": 4.82,
-      "yesterdayClose": 4.84,
-      "pe": 6.73,
+      "price": 4.8,
+      "yesterdayClose": 4.82,
+      "pe": 6.7,
       "pb": 0.4,
       "marketCap": "0.00",
-      "ma120": 4.488,
-      "updateTime": "2026/12/15 18:30:31"
+      "ma120": 4.492,
+      "updateTime": "2026/12/16 12:55:23"
     },
     {
       "category": "备1",
@@ -164,13 +164,13 @@
       "dividendPayoutRatio": 15,
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
-      "price": 6.11,
-      "yesterdayClose": 6.12,
-      "pe": 6.43,
+      "price": 6.04,
+      "yesterdayClose": 6.11,
+      "pe": 6.36,
       "pb": 0.3,
       "marketCap": "0.00",
       "ma120": 6.006,
-      "updateTime": "2026/12/15 18:30:33"
+      "updateTime": "2026/12/16 12:55:25"
     },
     {
       "category": "备1",
@@ -183,13 +183,13 @@
       "dividendPayoutRatio": 20,
       "isStateOwned": true,
       "positionRule": "不建议配置，估值泡沫化",
-      "price": 4.63,
-      "yesterdayClose": 4.68,
-      "pe": 11.09,
+      "price": 4.57,
+      "yesterdayClose": 4.63,
+      "pe": 10.94,
       "pb": 0.54,
       "marketCap": "0.00",
-      "ma120": 4.596,
-      "updateTime": "2026/12/15 18:30:34"
+      "ma120": 4.593,
+      "updateTime": "2026/12/16 12:55:26"
     },
     {
       "category": "备1",
@@ -202,13 +202,13 @@
       "dividendPayoutRatio": 50,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位10%",
-      "price": 5.41,
-      "yesterdayClose": 5.33,
-      "pe": 19.48,
-      "pb": 1.26,
+      "price": 5.32,
+      "yesterdayClose": 5.41,
+      "pe": 19.16,
+      "pb": 1.24,
       "marketCap": "0.00",
-      "ma120": 4.902,
-      "updateTime": "2026/12/15 18:30:35"
+      "ma120": null,
+      "updateTime": "2026/12/16 12:55:27"
     },
     {
       "category": "备2",
@@ -221,13 +221,13 @@
       "dividendPayoutRatio": 50,
       "isStateOwned": false,
       "positionRule": "单只≤总仓位10%，仅卫星仓配置",
-      "price": 77.91,
-      "yesterdayClose": 78.71,
-      "pe": 24.81,
-      "pb": 2.55,
+      "price": 76.47,
+      "yesterdayClose": 77.91,
+      "pe": 24.35,
+      "pb": 2.51,
       "marketCap": "0.00",
       "ma120": null,
-      "updateTime": "2026/12/15 18:30:36"
+      "updateTime": "2026/12/16 12:55:28"
     }
   ]
 }
