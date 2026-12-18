@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026/12/18 01:35:21",
+  "updateTime": "2026/12/18 11:45:46",
   "stockList": [
     {
       "category": "核1",
@@ -12,13 +12,13 @@
       "dividendPayoutRatio": 70,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位20%，3只合计60%-70%",
-      "price": 30.37,
-      "yesterdayClose": 30.67,
-      "pe": 22.76,
-      "pb": 3.25,
+      "price": 30.27,
+      "yesterdayClose": 30.37,
+      "pe": 22.68,
+      "pb": 3.24,
       "marketCap": "0.00",
-      "ma120": 28.922,
-      "updateTime": "2026/12/18 01:35:06"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:29"
     },
     {
       "category": "核1",
@@ -31,13 +31,13 @@
       "dividendPayoutRatio": 60,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位20%，3只合计60%-70%",
-      "price": 50.2,
-      "yesterdayClose": 50.36,
-      "pe": 20.15,
-      "pb": 2.47,
+      "price": 50.54,
+      "yesterdayClose": 50.2,
+      "pe": 20.29,
+      "pb": 2.49,
       "marketCap": "0.00",
-      "ma120": 46.483,
-      "updateTime": "2026/12/18 01:35:07"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:30"
     },
     {
       "category": "核1",
@@ -50,13 +50,13 @@
       "dividendPayoutRatio": 65,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位15%，3只合计60%-70%",
-      "price": 4.73,
-      "yesterdayClose": 4.72,
-      "pe": 16.99,
+      "price": 4.72,
+      "yesterdayClose": 4.73,
+      "pe": 16.96,
       "pb": 0.57,
       "marketCap": "0.00",
-      "ma120": 4.744,
-      "updateTime": "2026/12/18 01:35:08"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:32"
     },
     {
       "category": "备1",
@@ -69,13 +69,13 @@
       "dividendPayoutRatio": 55,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 56.02,
-      "yesterdayClose": 56.7,
-      "pe": 17.71,
-      "pb": 3.9,
+      "price": 56.55,
+      "yesterdayClose": 56.02,
+      "pe": 17.88,
+      "pb": 3.94,
       "marketCap": "0.00",
-      "ma120": 54.341,
-      "updateTime": "2026/12/18 01:35:10"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:33"
     },
     {
       "category": "备1",
@@ -88,13 +88,13 @@
       "dividendPayoutRatio": 52,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 33.38,
-      "yesterdayClose": 34.06,
-      "pe": 21.24,
-      "pb": 3.9,
+      "price": 33.73,
+      "yesterdayClose": 33.38,
+      "pe": 21.46,
+      "pb": 3.94,
       "marketCap": "0.00",
-      "ma120": 27.889,
-      "updateTime": "2026/12/18 01:35:11"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:35"
     },
     {
       "category": "备1",
@@ -107,13 +107,13 @@
       "dividendPayoutRatio": 60,
       "isStateOwned": false,
       "positionRule": "单只≤体系1总仓位10%，民企卫星仓≤20%",
-      "price": 39.23,
-      "yesterdayClose": 39.62,
-      "pe": 8.86,
-      "pb": 1.46,
+      "price": 39.37,
+      "yesterdayClose": 39.23,
+      "pe": 8.89,
+      "pb": 1.47,
       "marketCap": "0.00",
-      "ma120": 38.66,
-      "updateTime": "2026/12/18 01:35:12"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:36"
     },
     {
       "category": "备1",
@@ -126,13 +126,13 @@
       "dividendPayoutRatio": 30,
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
-      "price": 7.32,
-      "yesterdayClose": 7.34,
-      "pe": 8.35,
-      "pb": 0.88,
+      "price": 7.34,
+      "yesterdayClose": 7.32,
+      "pe": 8.38,
+      "pb": 0.89,
       "marketCap": "0.00",
-      "ma120": 6.898,
-      "updateTime": "2026/12/18 01:35:14"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:38"
     },
     {
       "category": "备1",
@@ -145,13 +145,13 @@
       "dividendPayoutRatio": 20,
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
-      "price": 4.75,
-      "yesterdayClose": 4.79,
-      "pe": 6.63,
+      "price": 4.74,
+      "yesterdayClose": 4.75,
+      "pe": 6.62,
       "pb": 0.39,
       "marketCap": "0.00",
-      "ma120": 4.496,
-      "updateTime": "2026/12/18 01:35:15"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:39"
     },
     {
       "category": "备1",
@@ -165,12 +165,12 @@
       "isStateOwned": true,
       "positionRule": "单只≤总仓位5%，仅体系1卫星仓配置",
       "price": 6.03,
-      "yesterdayClose": 6.04,
+      "yesterdayClose": 6.03,
       "pe": 6.35,
       "pb": 0.29,
       "marketCap": "0.00",
-      "ma120": 6.007,
-      "updateTime": "2026/12/18 01:35:16"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:41"
     },
     {
       "category": "备1",
@@ -183,13 +183,13 @@
       "dividendPayoutRatio": 20,
       "isStateOwned": true,
       "positionRule": "不建议配置，估值泡沫化",
-      "price": 4.56,
-      "yesterdayClose": 4.57,
-      "pe": 10.92,
-      "pb": 0.54,
+      "price": 4.55,
+      "yesterdayClose": 4.56,
+      "pe": 10.9,
+      "pb": 0.53,
       "marketCap": "0.00",
-      "ma120": 4.592,
-      "updateTime": "2026/12/18 01:35:17"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:42"
     },
     {
       "category": "备1",
@@ -202,13 +202,13 @@
       "dividendPayoutRatio": 50,
       "isStateOwned": true,
       "positionRule": "单只≤体系1总仓位10%",
-      "price": 5.24,
-      "yesterdayClose": 5.3,
-      "pe": 18.87,
-      "pb": 1.22,
+      "price": 5.33,
+      "yesterdayClose": 5.24,
+      "pe": 19.19,
+      "pb": 1.24,
       "marketCap": "0.00",
-      "ma120": 4.917,
-      "updateTime": "2026/12/18 01:35:19"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:44"
     },
     {
       "category": "备2",
@@ -221,13 +221,13 @@
       "dividendPayoutRatio": 50,
       "isStateOwned": false,
       "positionRule": "单只≤总仓位10%，仅卫星仓配置",
-      "price": 75.98,
-      "yesterdayClose": 76.6,
-      "pe": 24.19,
+      "price": 76.03,
+      "yesterdayClose": 75.98,
+      "pe": 24.21,
       "pb": 2.49,
       "marketCap": "0.00",
-      "ma120": 72.896,
-      "updateTime": "2026/12/18 01:35:20"
+      "ma120": null,
+      "updateTime": "2026/12/18 11:45:45"
     }
   ]
 }
